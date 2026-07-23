@@ -14,7 +14,7 @@ automatisch `comfyui_0007.txt` mit dem Prompt-Inhalt.
 
 1. Diesen Ordner nach `ComfyUI/custom_nodes/` kopieren (oder dort klonen):
    ```
-   git clone https://github.com/DEIN_BENUTZERNAME/ComfyUI_SaveImagePlusPrompt.git
+   git clone https://github.com/Slartibart23/ComfyUI_SaveImagePlusPrompt.git
    ```
 2. ComfyUI neu starten. Es werden keine zusätzlichen Pakete benötigt.
 
